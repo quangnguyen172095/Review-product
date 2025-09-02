@@ -1,0 +1,409 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\controllers\\adminproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\controllers\\adminproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\controllers\\admindashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\controllers\\admindashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\controllers\\productdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\controllers\\productdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|d:\\semester 8\\prn231\\project prn231\\webapp\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|d:\\semester 8\\prn231\\project prn231\\webapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|solutionrelative:webapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|d:\\semester 8\\prn231\\project prn231\\webapp\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|solutionrelative:webapp\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\modelview\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\modelview\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\automapper\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\automapper\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\modelview\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\modelview\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|d:\\semester 8\\prn231\\project prn231\\webapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|solutionrelative:webapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|d:\\semester 8\\prn231\\project prn231\\webapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|d:\\semester 8\\prn231\\project prn231\\webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|solutionrelative:webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\modelview\\adminproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\modelview\\adminproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|d:\\semester 8\\prn231\\project prn231\\api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49517C-71E3-429A-8D1B-79A0D9D20FF5}|API\\API.csproj|solutionrelative:api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|d:\\semester 8\\prn231\\project prn231\\webapp\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|d:\\semester 8\\prn231\\project prn231\\webapp\\models\\adminproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|solutionrelative:webapp\\models\\adminproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|d:\\semester 8\\prn231\\project prn231\\webapp\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|d:\\semester 8\\prn231\\project prn231\\webapp\\models\\productupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC19BD3-4FC3-4CB8-B2D2-E15542FE72A3}|WebApp\\WebApp.csproj|solutionrelative:webapp\\models\\productupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 315,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductDetailController.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\ProductDetailController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\ProductDetailController.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\ProductDetailController.cs",
+              "RelativeToolTip": "API\\Controllers\\ProductDetailController.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-02T01:30:05.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T16:29:43.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "WebApp\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "WebApp\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAowNAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T14:37:33.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAswIsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T15:47:59.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminDashboardController.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\AdminDashboardController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\AdminDashboardController.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\AdminDashboardController.cs",
+              "RelativeToolTip": "API\\Controllers\\AdminDashboardController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAowFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T14:30:34.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAI4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-29T14:29:22.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminProductController.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\AdminProductController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\AdminProductController.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\AdminProductController.cs",
+              "RelativeToolTip": "API\\Controllers\\AdminProductController.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAkwC8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T14:30:16.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-02T01:35:25.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "WebApp\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "WebApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAswGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T16:25:11.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\ModelView\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "API\\ModelView\\RegisterRequest.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\ModelView\\RegisterRequest.cs",
+              "RelativeToolTip": "API\\ModelView\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T16:15:27.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\RegisterController.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "API\\Controllers\\RegisterController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA2wCEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T16:14:54.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "API\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAUwEcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T19:26:05.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\AutoMapper\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "API\\AutoMapper\\AutoMapperProfile.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\AutoMapper\\AutoMapperProfile.cs",
+              "RelativeToolTip": "API\\AutoMapper\\AutoMapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T16:08:55.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\ModelView\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "API\\ModelView\\ProductViewModel.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\ModelView\\ProductViewModel.cs",
+              "RelativeToolTip": "API\\ModelView\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T16:04:16.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApp\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCcAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T15:53:31.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAFMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-29T14:29:19.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Program.cs",
+              "RelativeDocumentMoniker": "WebApp\\Program.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Program.cs",
+              "RelativeToolTip": "WebApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T15:32:54.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateProduct.cshtml",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Admin\\CreateProduct.cshtml",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Admin\\CreateProduct.cshtml",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAwwNsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-29T15:42:19.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminProductRequest.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\ModelView\\AdminProductRequest.cs",
+              "RelativeDocumentMoniker": "API\\ModelView\\AdminProductRequest.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\ModelView\\AdminProductRequest.cs",
+              "RelativeToolTip": "API\\ModelView\\AdminProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T14:58:23.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "API\\Models\\Product.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\Models\\Product.cs",
+              "RelativeToolTip": "API\\Models\\Product.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T19:11:24.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminProductViewModel.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Models\\AdminProductViewModel.cs",
+              "RelativeDocumentMoniker": "WebApp\\Models\\AdminProductViewModel.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Models\\AdminProductViewModel.cs",
+              "RelativeToolTip": "WebApp\\Models\\AdminProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T14:37:06.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Admin\\EditProduct.cshtml",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Admin\\EditProduct.cshtml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAwwKgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-29T14:36:29.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductUpdateRequest.cs",
+              "DocumentMoniker": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Models\\ProductUpdateRequest.cs",
+              "RelativeDocumentMoniker": "WebApp\\Models\\ProductUpdateRequest.cs",
+              "ToolTip": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\Models\\ProductUpdateRequest.cs",
+              "RelativeToolTip": "WebApp\\Models\\ProductUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T15:00:30.612Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 14,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 15,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

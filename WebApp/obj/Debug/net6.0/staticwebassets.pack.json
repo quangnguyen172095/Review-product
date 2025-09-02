@@ -1,0 +1,409 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\WebApp.bundle.scp.css",
+      "PackagePath": "staticwebassets\\WebApp.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\1_047227c6-eafb-43b8-a8d7-34ab6e0b9154.jpg",
+      "PackagePath": "staticwebassets\\Images\\1_047227c6-eafb-43b8-a8d7-34ab6e0b9154.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\1_04df605d-1822-400a-9d5b-b2149d5df876.jpg",
+      "PackagePath": "staticwebassets\\Images\\1_04df605d-1822-400a-9d5b-b2149d5df876.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\1_e45252eb-c9c1-458c-a094-b593f044cf1e.jpg",
+      "PackagePath": "staticwebassets\\Images\\1_e45252eb-c9c1-458c-a094-b593f044cf1e.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\2_6eb3df48-8109-4f2f-b97d-26b7959960ac.jpg",
+      "PackagePath": "staticwebassets\\Images\\2_6eb3df48-8109-4f2f-b97d-26b7959960ac.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\2_987c079b-503f-4b14-b9aa-16efd1cec70e.jpg",
+      "PackagePath": "staticwebassets\\Images\\2_987c079b-503f-4b14-b9aa-16efd1cec70e.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\2_af885744-18d5-4e93-b648-36ffab7fff9e.jpg",
+      "PackagePath": "staticwebassets\\Images\\2_af885744-18d5-4e93-b648-36ffab7fff9e.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\3_36c2af98-c03e-4d1f-bfa5-c00d7cf97fd0.jpg",
+      "PackagePath": "staticwebassets\\Images\\3_36c2af98-c03e-4d1f-bfa5-c00d7cf97fd0.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\3_44f2325d-2780-4fe2-a2b1-63eda41f243f.jpg",
+      "PackagePath": "staticwebassets\\Images\\3_44f2325d-2780-4fe2-a2b1-63eda41f243f.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\3_c53f79b0-7613-456b-9e1a-4ee45ef48f2b.jpg",
+      "PackagePath": "staticwebassets\\Images\\3_c53f79b0-7613-456b-9e1a-4ee45ef48f2b.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\Iphone16.jpg",
+      "PackagePath": "staticwebassets\\Images\\Iphone16.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\Iphone16_93261895-b825-4b55-9fe4-c518e71a1677.jpg",
+      "PackagePath": "staticwebassets\\Images\\Iphone16_93261895-b825-4b55-9fe4-c518e71a1677.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\corgi_d0de5de8-cc24-4ce1-9583-78f956f51abc.jpg",
+      "PackagePath": "staticwebassets\\Images\\corgi_d0de5de8-cc24-4ce1-9583-78f956f51abc.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\iphone-15.jpg",
+      "PackagePath": "staticwebassets\\Images\\iphone-15.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\iphone16_1.jpg",
+      "PackagePath": "staticwebassets\\Images\\iphone16_1.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\iphone16_1_64c35fa4-4b8c-4887-8081-e2b4f10c2159.jpg",
+      "PackagePath": "staticwebassets\\Images\\iphone16_1_64c35fa4-4b8c-4887-8081-e2b4f10c2159.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\iphone16_2.jpg",
+      "PackagePath": "staticwebassets\\Images\\iphone16_2.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\iphone16_2_a22a2ade-d46c-464b-aad0-d09a6845f540.jpg",
+      "PackagePath": "staticwebassets\\Images\\iphone16_2_a22a2ade-d46c-464b-aad0-d09a6845f540.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\iphone16_3.jpg",
+      "PackagePath": "staticwebassets\\Images\\iphone16_3.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\iphone16_3_340c830c-de48-4465-b716-c9abb26698cb.jpg",
+      "PackagePath": "staticwebassets\\Images\\iphone16_3_340c830c-de48-4465-b716-c9abb26698cb.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\main_17fdff90-139b-442d-87f5-67b574bbbff3.jpg",
+      "PackagePath": "staticwebassets\\Images\\main_17fdff90-139b-442d-87f5-67b574bbbff3.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\main_5f2b7527-620d-433f-b959-d2d0332dd8f1.jpg",
+      "PackagePath": "staticwebassets\\Images\\main_5f2b7527-620d-433f-b959-d2d0332dd8f1.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\main_f7f10d57-c90b-4548-87a0-b9583a29b71b.jpg",
+      "PackagePath": "staticwebassets\\Images\\main_f7f10d57-c90b-4548-87a0-b9583a29b71b.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\sonyxm4.jpg",
+      "PackagePath": "staticwebassets\\Images\\sonyxm4.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\sonyxm4_882abdcb-7c87-46ef-a218-d801de09fd93.jpg",
+      "PackagePath": "staticwebassets\\Images\\sonyxm4_882abdcb-7c87-46ef-a218-d801de09fd93.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\tvsamsung.jpg",
+      "PackagePath": "staticwebassets\\Images\\tvsamsung.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\tvsamsung_1.jpg",
+      "PackagePath": "staticwebassets\\Images\\tvsamsung_1.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\tvsamsung_2.jpg",
+      "PackagePath": "staticwebassets\\Images\\tvsamsung_2.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\tvsamsung_3.jpg",
+      "PackagePath": "staticwebassets\\Images\\tvsamsung_3.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\vivobook.jpg",
+      "PackagePath": "staticwebassets\\Images\\vivobook.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\vivobook_1.jpg",
+      "PackagePath": "staticwebassets\\Images\\vivobook_1.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\vivobook_2.jpg",
+      "PackagePath": "staticwebassets\\Images\\vivobook_2.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\vivobook_3.jpg",
+      "PackagePath": "staticwebassets\\Images\\vivobook_3.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\vivobook_e139e0b1-d5d8-43bc-8578-226998c50529.jpg",
+      "PackagePath": "staticwebassets\\Images\\vivobook_e139e0b1-d5d8-43bc-8578-226998c50529.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\xm4_1.jpg",
+      "PackagePath": "staticwebassets\\Images\\xm4_1.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\xm4_2.jpg",
+      "PackagePath": "staticwebassets\\Images\\xm4_2.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\Images\\xm4_3.jpg",
+      "PackagePath": "staticwebassets\\Images\\xm4_3.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\WebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.WebApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.WebApp.props",
+      "PackagePath": "build\\WebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.WebApp.props",
+      "PackagePath": "buildMultiTargeting\\WebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.WebApp.props",
+      "PackagePath": "buildTransitive\\WebApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

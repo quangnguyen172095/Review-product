@@ -1,0 +1,89 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\1_047227c6-eafb-43b8-a8d7-34ab6e0b9154.jpg",
+      "PackagePath": "staticwebassets\\images\\1_047227c6-eafb-43b8-a8d7-34ab6e0b9154.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\1_04df605d-1822-400a-9d5b-b2149d5df876.jpg",
+      "PackagePath": "staticwebassets\\images\\1_04df605d-1822-400a-9d5b-b2149d5df876.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\1_2e5b5e60-b32b-4c72-9199-fa6bbfab95fc.jpg",
+      "PackagePath": "staticwebassets\\images\\1_2e5b5e60-b32b-4c72-9199-fa6bbfab95fc.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\1_e45252eb-c9c1-458c-a094-b593f044cf1e.jpg",
+      "PackagePath": "staticwebassets\\images\\1_e45252eb-c9c1-458c-a094-b593f044cf1e.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\2_15191867-4597-4e52-b59c-262899175e25.jpg",
+      "PackagePath": "staticwebassets\\images\\2_15191867-4597-4e52-b59c-262899175e25.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\2_6eb3df48-8109-4f2f-b97d-26b7959960ac.jpg",
+      "PackagePath": "staticwebassets\\images\\2_6eb3df48-8109-4f2f-b97d-26b7959960ac.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\2_987c079b-503f-4b14-b9aa-16efd1cec70e.jpg",
+      "PackagePath": "staticwebassets\\images\\2_987c079b-503f-4b14-b9aa-16efd1cec70e.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\2_af885744-18d5-4e93-b648-36ffab7fff9e.jpg",
+      "PackagePath": "staticwebassets\\images\\2_af885744-18d5-4e93-b648-36ffab7fff9e.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\3_19de2769-8bc1-437b-ae7f-e6c866e5432e.jpg",
+      "PackagePath": "staticwebassets\\images\\3_19de2769-8bc1-437b-ae7f-e6c866e5432e.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\3_36c2af98-c03e-4d1f-bfa5-c00d7cf97fd0.jpg",
+      "PackagePath": "staticwebassets\\images\\3_36c2af98-c03e-4d1f-bfa5-c00d7cf97fd0.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\3_44f2325d-2780-4fe2-a2b1-63eda41f243f.jpg",
+      "PackagePath": "staticwebassets\\images\\3_44f2325d-2780-4fe2-a2b1-63eda41f243f.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\3_c53f79b0-7613-456b-9e1a-4ee45ef48f2b.jpg",
+      "PackagePath": "staticwebassets\\images\\3_c53f79b0-7613-456b-9e1a-4ee45ef48f2b.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\corgi_d0de5de8-cc24-4ce1-9583-78f956f51abc.jpg",
+      "PackagePath": "staticwebassets\\images\\corgi_d0de5de8-cc24-4ce1-9583-78f956f51abc.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\main_17fdff90-139b-442d-87f5-67b574bbbff3.jpg",
+      "PackagePath": "staticwebassets\\images\\main_17fdff90-139b-442d-87f5-67b574bbbff3.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\main_5880f147-0f83-46ac-89b8-3bf3dcd52f59.jpg",
+      "PackagePath": "staticwebassets\\images\\main_5880f147-0f83-46ac-89b8-3bf3dcd52f59.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\main_5f2b7527-620d-433f-b959-d2d0332dd8f1.jpg",
+      "PackagePath": "staticwebassets\\images\\main_5f2b7527-620d-433f-b959-d2d0332dd8f1.jpg"
+    },
+    {
+      "Id": "D:\\Semester 8\\PRN231\\PROJECT PRN231\\API\\wwwroot\\images\\main_f7f10d57-c90b-4548-87a0-b9583a29b71b.jpg",
+      "PackagePath": "staticwebassets\\images\\main_f7f10d57-c90b-4548-87a0-b9583a29b71b.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.API.props",
+      "PackagePath": "build\\API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.API.props",
+      "PackagePath": "buildMultiTargeting\\API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.API.props",
+      "PackagePath": "buildTransitive\\API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

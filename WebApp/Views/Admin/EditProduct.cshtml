@@ -1,0 +1,182 @@
+﻿@model WebApp.Models.AdminProductViewModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Update Product";
+    var userName = User.Identity.IsAuthenticated ? User.Identity.Name : "";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+</head>
+<body>
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div class="alert alert-danger">
+            <ul>
+                @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                {
+                    <li>@error.ErrorMessage</li>
+                }
+            </ul>
+        </div>
+    }
+
+    <header class="header">
+        <div class="header-left">
+            <h1>Admin Dashboard</h1>
+        </div>
+        <div class="header-right">
+            @if (User.Identity.IsAuthenticated)
+            {
+                <span>Hello, Admin @userName</span>
+                <form asp-controller="Account" asp-action="Logout" method="post" style="display:inline;">
+                    <button type="submit" class="btn">Logout</button>
+                </form>
+            }
+            else
+            {
+                <a asp-controller="Account" asp-action="Login" class="btn">Login</a>
+            }
+        </div>
+    </header>
+
+    <div class="main-content">
+        <div class="content-section">
+            <h2>Update Product</h2>
+            <form asp-action="EditProduct" method="post" enctype="multipart/form-data">
+                <input type="hidden" asp-for="ProductId" />
+
+                <label>Product Name</label>
+                <input asp-for="ProductName" class="form-control" required />
+
+                <label>Product Description</label>
+                <textarea asp-for="ProductDescription" class="form-control" required></textarea>
+
+                <label>Price (USD)</label>
+                <input asp-for="Price" class="form-control" type="number" step="0.01" required />
+
+                <label>Category</label>
+                <select asp-for="CategoryId" asp-items="ViewBag.Categories" class="form-control" required></select>
+
+                <label>Main Product Image (JPG)</label>
+                <input type="file" name="MainImage" accept=".jpg" class="form-control" />
+
+                <label>Additional Image 1 (JPG)</label>
+                <input type="file" name="DetailImage1" accept=".jpg" class="form-control" />
+                <label>Additional Image 2 (JPG)</label>
+                <input type="file" name="DetailImage2" accept=".jpg" class="form-control" />
+                <label>Additional Image 3 (JPG)</label>
+                <input type="file" name="DetailImage3" accept=".jpg" class="form-control" />
+
+                <label>Additional Text 1</label>
+                <input asp-for="Text1" class="form-control" />
+                <label>Additional Text 2</label>
+                <input asp-for="Text2" class="form-control" />
+                <label>Additional Text 3</label>
+                <input asp-for="Text3" class="form-control" />
+
+                <button type="submit" class="btn btn-primary">Update Product</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+
+<style>
+    .content-section form input[asp-for="Text1"],
+    .content-section form input[asp-for="Text2"],
+    .content-section form input[asp-for="Text3"] {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .content-section {
+        background-color: #ffffff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .content-section h2 {
+        font-size: 24px;
+        color: #333;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .content-section form {
+        display: grid;
+        gap: 15px;
+    }
+
+    .content-section form label {
+        font-weight: bold;
+        margin-bottom: 5px;
+        color: #555;
+    }
+
+    .content-section form input,
+    .content-section form select,
+    .content-section form textarea {
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 14px;
+        transition: border-color 0.3s ease;
+    }
+
+    .content-section form input:focus,
+    .content-section form select:focus,
+    .content-section form textarea:focus {
+        border-color: #4CAF50;
+        outline: none;
+    }
+
+    .content-section form .btn-primary {
+        background-color: #4CAF50;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    .content-section form .btn-primary:hover {
+        background-color: #45a049;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #4CAF50;
+        padding: 10px 20px;
+        color: white;
+    }
+
+    .header-right .btn {
+        margin-left: 10px;
+        text-decoration: none;
+        color: white;
+        background-color: #333;
+        padding: 8px 12px;
+        border-radius: 5px;
+    }
+
+    .main-content {
+        display: flex;
+        gap: 20px;
+        padding: 15px;
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+    }
+</style>

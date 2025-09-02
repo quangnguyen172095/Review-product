@@ -1,0 +1,269 @@
+﻿@model WebApp.Models.HomePageViewModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Home";
+    var userName = User.Identity.IsAuthenticated ? User.Identity.Name : "";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+</head>
+<body>
+    <!-- Header with Login/Logout -->
+    <header class="header">
+        <div class="header-left">
+            <h1>Review Product</h1>
+        </div>
+        <div class="header-right">
+            @if (User.Identity.IsAuthenticated)
+            {
+                <span>Hello, @userName</span>
+                <form asp-controller="Account" asp-action="Logout" method="post" style="display:inline;">
+                    <button type="submit" class="btn" style="background-color: #e74c3c; margin-left: 10px;">
+                        Logout
+                    </button>
+                </form>
+            }
+            else
+            {
+                <a asp-controller="Account" asp-action="Login" class="btn">Login</a>
+                <a asp-controller="Account" asp-action="Register" class="btn">Sign Up</a>
+            }
+
+        </div>
+    </header>
+
+    <!-- Horizontal Category Navigation -->
+    <nav class="category-nav">
+        <ul>
+            <li><a asp-controller="Home" asp-action="Index">All products</a></li>
+            @foreach (var category in Model.Categories)
+            {
+                <li>
+                    <a asp-controller="Home" asp-action="Index" asp-route-categoryId="@category.CategoryId">
+                        @category.CategoryName
+                    </a>
+                </li>
+            }
+        </ul>
+    </nav>
+
+    <!-- Main content: Price Filter on the left and Product List -->
+    <div class="main-content">
+        <!-- Price Filter on the left -->
+        <aside class="filters">
+            <h2>Filter by Price</h2>
+            <form method="get" asp-action="Index" asp-controller="Home">
+                @if (Model.SelectedCategoryId.HasValue)
+                {
+                    <input type="hidden" name="categoryId" value="@Model.SelectedCategoryId" />
+                }
+                <select name="priceRange">
+                    <option value="">Select Price Range</option>
+                    <option value="under-500">Under 500 USD</option>
+                    <option value="500-1000">500 - 1000 USD</option>
+                    <option value="1000-1500">1000 - 1500 USD</option>
+                    <option value="1500-2000">1500 - 2000 USD</option>
+                </select>
+                @if (Model.SelectedCategoryId.HasValue)
+                {
+                    <input type="hidden" name="categoryId" value="@Model.SelectedCategoryId.Value" />
+                }
+                <button type="submit">Search</button>
+            </form>
+        </aside>
+
+        <!-- Product List -->
+        <div class="product-list">
+            @foreach (var product in Model.Products)
+            {
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="@Url.Content($"~/Images/{product.ProductImageUrl}")" alt="@product.ProductName" class="product-image" />
+                    </div>
+                    <div class="product-info">
+                        <h2 class="product-title">@product.ProductDescription</h2>
+                        <p class="product-name">Name: @product.ProductName</p>
+                        <p class="product-category">Category: @product.CategoryName</p>
+                        <p class="product-rating">
+                            Star:
+                            @for (int i = 1; i <= 5; i++)
+                            {
+                                if (i <= (int)product.AverageRating)
+                                {
+                                    <span>★</span>
+                                }
+                                else
+                                {
+                                    <span>☆</span>
+                                }
+                            }
+                            (@product.AverageRating.ToString("0.0")/5)
+                        </p>
+                        <p class="product-upload">Upload: @product.UploadDate.ToString("MM/dd/yyyy h:mm tt")</p>
+                        <a asp-controller="Product" asp-action="Detail" asp-route-id="@product.ProductId" class="view-detail">View Detail</a>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</body>
+</html>
+
+<!-- CSS Styling -->
+<style>
+    /* Base Styles */
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Header */
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #4CAF50;
+        padding: 10px 20px;
+        color: white;
+    }
+
+    .header-left h1 {
+        margin: 0;
+    }
+
+    .header-right .btn {
+        margin-left: 10px;
+        text-decoration: none;
+        color: white;
+        background-color: #333;
+        padding: 8px 12px;
+        border-radius: 5px;
+    }
+
+        .header-right .btn:hover {
+            background-color: #555;
+        }
+
+    /* Horizontal Category Navigation */
+    .category-nav ul {
+        list-style-type: none;
+        padding: 10px;
+        margin: 0;
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        background-color: #f4f4f4;
+    }
+
+        .category-nav ul li a {
+            text-decoration: none;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+
+            .category-nav ul li a:hover {
+                text-decoration: underline;
+            }
+
+    /* Main Content Layout */
+    .main-content {
+        display: flex;
+        gap: 20px;
+        padding: 15px;
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    /* Sidebar Filter */
+    .filters {
+        width: 250px;
+        min-height: 100vh;
+        padding: 15px;
+        background-color: #f4f4f4;
+        border-radius: 5px;
+        position: sticky;
+        top: 0;
+    }
+
+        .filters h2 {
+            margin-top: 0;
+        }
+
+        .filters select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+    /* Product List */
+    .product-list {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .product-card {
+        display: flex;
+        gap: 15px;
+        padding: 15px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .product-image-container {
+        flex-shrink: 0;
+    }
+
+    .product-image {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 5px;
+    }
+
+    .product-info {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .product-title {
+        font-size: 18px;
+        font-weight: bold;
+        color: #333;
+        margin: 0;
+    }
+
+    .product-name, .product-category, .product-rating, .product-upload {
+        margin: 3px 0;
+        color: #666;
+    }
+
+    .view-detail {
+        text-decoration: none;
+        color: #4CAF50;
+        font-weight: bold;
+        align-self: flex-start;
+    }
+
+        .view-detail:hover {
+            text-decoration: underline;
+        }
+
+    .product-rating span {
+        color: gold;
+    }
+</style>

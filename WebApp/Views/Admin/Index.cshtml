@@ -1,0 +1,411 @@
+﻿@model WebApp.Models.AdminDashboardViewModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Admin Home";
+    var userName = User.Identity.Name;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <h1>Admin Dashboard</h1>
+        </div>
+        <div class="header-right">
+            <span>Hello, Admin @userName</span>
+            <form asp-controller="Account" asp-action="Logout" method="post" style="display:inline;">
+                <button type="submit" class="btn">Logout</button>
+            </form>
+        </div>
+    </header>
+
+    <nav class="category-nav">
+        <ul>
+            <li><a asp-action="Index" asp-route-show="products" class="@(Model.Show == "products" ? "active" : "")">Manage Products</a></li>
+            <li><a asp-action="Index" asp-route-show="reports" class="@(Model.Show == "reports" ? "active" : "")">Manage Reports</a></li>
+            <li><a asp-action="Index" asp-route-show="users" class="@(Model.Show == "users" ? "active" : "")">Manage Users</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-content">
+        <aside class="admin-sidebar">
+            <h2>Admin Menu</h2>
+            <ul>
+                <li><a asp-action="Index" asp-route-show="products" class="@(Model.Show == "products" ? "selected" : "")">Manage Products</a></li>
+                <li><a asp-action="Index" asp-route-show="reports" class="@(Model.Show == "reports" ? "selected" : "")">Manage Reports</a></li>
+                <li><a asp-action="Index" asp-route-show="users" class="@(Model.Show == "users" ? "selected" : "")">Manage Users</a></li>
+            </ul>
+        </aside>
+
+
+        <div class="content-section">
+            @if (Model.Show == "products")
+            {
+                <h2>Product List</h2>
+                <form asp-action="CreateProduct" method="get">
+                    <button type="submit" class="create-post-button">Create New Post</button>
+                </form>
+                <div class="product-list">
+                    @foreach (var product in Model.Products)
+                    {
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="@Url.Content($"~/Images/{product.ProductImageUrl}")" alt="@product.ProductName" class="product-image" />
+                            </div>
+                            <div class="product-info">
+                                <h2 class="product-title">@product.ProductDescription</h2>
+                                <p>Name: @product.ProductName</p>
+                                <p>Category: @product.CategoryName</p>
+                                <p>Price: $@product.Price</p>
+                                <p>Uploaded: @product.UploadDate.ToString("MM/dd/yyyy HH:mm")</p>
+                                <p>
+                                    Rating:
+                                    @for (int i = 1; i <= 5; i++)
+                                    {
+                                        <span>@(i <= (int)product.AverageRating ? "★" : "☆")</span>
+                                    }
+                                    (@product.AverageRating.ToString("0.0")/5)
+                                </p>
+                                <div class="product-actions">
+                                    <a asp-controller="Admin" asp-action="EditProduct" asp-route-productId="@product.ProductId" class="edit-button">Edit</a>
+                                    <form asp-action="DeleteProduct" method="post" asp-route-productId="@product.ProductId" style="display:inline;">
+                                        <button type="submit" class="delete-button" onclick="return confirm('Are you sure to delete this product?')">Delete</button>
+                                    </form>
+                                </div>
+
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+            else if (Model.Show == "reports")
+            {
+                <h2>Report List</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Report ID</th>
+                            <th>User Name</th>
+                            <th>Comment By</th>
+                            <th>Product</th>
+                            <th>Reported At</th>
+                            <th>Comment</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var report in Model.Reports)
+                        {
+                            <tr id="report-@report.ReportId">
+                                <td>@report.ReportId</td>
+                                <td>@report.UserName</td>
+                                <td>@report.CommentUserName</td>
+                                <td>@report.ProductName</td>
+                                <td>@report.ReportDate.ToString("MM/dd/yyyy HH:mm")</td>
+                                <td>@report.CommentText</td>
+                                <td>
+                                    <button class="delete-button" onclick="deleteReport(@report.ReportId, this)">Delete</button>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+            else if (Model.Show == "users")
+            {
+                <h2>User List</h2>
+                <ul>
+                    @foreach (var user in Model.Users)
+                    {
+                        <li>@user.UserName - @user.UserEmail</li>
+                    }
+                </ul>
+            }
+        </div>
+    </div>
+    <script>
+        // Lấy token từ claim được gán ở controller khi đăng nhập
+        const tokenFromClaim = '@User.FindFirst("jwt")?.Value';
+
+        if (tokenFromClaim) {
+            localStorage.setItem("jwtToken", tokenFromClaim);
+            console.log("✅ JWT token saved to localStorage.");
+        } else {
+            console.warn("⚠️ Token not found in claims.");
+        }
+
+        // Hàm xoá report bằng fetch
+        async function deleteReport(reportId, button) {
+            if (!confirm("Delete this report and related comment?")) return;
+
+            try {
+                const response = await fetch('http://localhost:5001/api/AdminDashboard/reports/' + reportId, {
+                    method: 'DELETE',
+                    headers: {
+                        'Authorization': 'Bearer ' + localStorage.getItem("jwtToken")
+                    }
+                });
+
+                if (response.ok) {
+                    alert("✅ Deleted!");
+                    const row = button.closest("tr");
+                    row.remove();
+                } else {
+                    const error = await response.text();
+                    alert("❌ Failed to delete: " + (error || response.status));
+                }
+            } catch (err) {
+                console.error("❌ Delete error:", err);
+                alert("❌ Network error during delete.");
+            }
+        }
+    </script>
+</body>
+</html>
+<style>
+    .delete-button {
+        background-color: #dc3545;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        padding: 8px 12px;
+        cursor: pointer;
+    }
+
+        .delete-button:hover {
+            background-color: #c82333;
+        }
+
+    .product-card {
+        display: flex;
+        gap: 15px;
+        padding: 15px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .product-title {
+        font-size: 18px;
+        font-weight: bold;
+        color: #333; /* Thay đổi màu chữ cho tiêu đề */
+    }
+
+    /* Header Section */
+    .header-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+        .header-section h2 {
+            margin: 0;
+        }
+
+    .create-post-button {
+        background-color: #4CAF50;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+        .create-post-button:hover {
+            background-color: #45a049;
+        }
+
+    /* Product Card Adjustments */
+    .product-card {
+        display: flex;
+        gap: 15px;
+        padding: 15px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .product-info {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .product-actions {
+        margin-left: auto; /* Pushes the buttons to the right */
+        display: flex;
+        gap: 10px;
+    }
+
+    .edit-button, .delete-button {
+        padding: 8px 12px;
+        border: none;
+        border-radius: 5px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .edit-button {
+        background-color: #007bff;
+        color: white;
+    }
+
+        .edit-button:hover {
+            background-color: #0056b3;
+        }
+
+    .delete-button {
+        background-color: #dc3545;
+        color: white;
+    }
+
+        .delete-button:hover {
+            background-color: #c82333;
+        }
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Header */
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #4CAF50;
+        padding: 10px 20px;
+        color: white;
+    }
+
+    .header-right .btn {
+        margin-left: 10px;
+        text-decoration: none;
+        color: white;
+        background-color: #333;
+        padding: 8px 12px;
+        border-radius: 5px;
+    }
+
+    /* Category Navigation */
+    .category-nav ul {
+        list-style-type: none;
+        padding: 10px;
+        margin: 0;
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        background-color: #f4f4f4;
+    }
+
+        .category-nav ul li a {
+            text-decoration: none;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+
+            .category-nav ul li a.active {
+                text-decoration: underline;
+                color: #333;
+            }
+
+    /* Main Content */
+    .main-content {
+        display: flex;
+        gap: 20px;
+        padding: 15px;
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    /* Sidebar */
+    .admin-sidebar {
+        width: 250px;
+        min-height: 100vh;
+        padding: 15px;
+        background-color: #f4f4f4;
+        border-radius: 5px;
+    }
+
+        .admin-sidebar ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+            .admin-sidebar ul li a {
+                display: block;
+                padding: 10px;
+                color: #333;
+                text-decoration: none;
+            }
+
+                .admin-sidebar ul li a.selected {
+                    font-weight: bold;
+                    background-color: #ddd;
+                    border-radius: 5px;
+                }
+
+    /* Content Section */
+    .content-section {
+        flex-grow: 1;
+        background-color: white;
+        padding: 20px;
+        border-radius: 5px;
+    }
+
+    .product-list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .product-card {
+        display: flex;
+        gap: 15px;
+        padding: 15px;
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .product-image-container {
+        flex-shrink: 0;
+    }
+
+    .product-image {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 5px;
+    }
+
+    .product-info {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .product-title {
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .product-category, .product-price {
+        color: #666;
+    }
+</style>
